@@ -41,8 +41,9 @@ I am Dogwalker-kryt, an Electronics Technician for Automation Technology. In add
 
 ### Languages
 
-<img src="https://skillicons.dev/icons?i=bash,python,rust,c,cpp&theme=dark" />
+<img src="https://skillicons.dev/icons?i=bash,python,c,cpp&theme=dark" />,
 
+x86_64 AMD64 Assembly 
 <!-- ### Frameworks & Tools
 
 <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,django&theme=dark" /> -->
