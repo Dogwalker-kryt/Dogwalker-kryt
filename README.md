@@ -11,19 +11,9 @@
   <a href="https://github.com/Dogwalker-kryt">
     <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github" />
   </a>
-  <!-- <a href="https://www.linkedin.com/in/YOUR_LINKEDIN/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
-  </a> -->
-  <!-- <a href="mailto:YOUR_EMAIL">
-    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a> -->
 </p>
 
 ### Building ideas into reality through code.
-
-<!-- <p>
-  <img src="https://komarev.com/ghpvc/?username=Dogwalker-kryt&style=flat-square&color=6366f1&label=PROFILE+VIEWS" alt="Profile views" />
-</p> -->
 
 </div>
 
@@ -31,7 +21,7 @@
 
 ## About Me
 
-I am Dogwalker-kryt, an Electronics Technician for Automation Technology. In addition to my professional role, I am a self-taught Developer with a strong focus on low-level systems development. Software development is not only a passion of mine but also a hobby that I continuously explore and refine.
+I am a self-taught developer with a strong focus on low-level systems development. Software development is not only a passion of mine but also a hobby that I continuously explore and refine.
 
 ---
 
@@ -41,12 +31,8 @@ I am Dogwalker-kryt, an Electronics Technician for Automation Technology. In add
 
 ### Languages
 
-<img src="https://skillicons.dev/icons?i=bash,python,c,cpp&theme=dark" />,
-
-x86_64 AMD64 Assembly 
-<!-- ### Frameworks & Tools
-
-<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,django&theme=dark" /> -->
+<img src="https://skillicons.dev/icons?i=bash,python,c,cpp&theme=dark" alt="Bash, Python, C, C++" height="48" />
+<img src="assets/asm.svg" alt="x86_64 Assembly" height="48" />
 
 ### Databases & Infrastructure
 
@@ -64,7 +50,7 @@ x86_64 AMD64 Assembly
 
 ### 🔹 Sectr-ctl
 
-A debian/ubuntu based CLI/TUI disk management software
+A Debian/Ubuntu-based CLI/TUI disk management software
 
 **Stack:** C/C++ · Make · Python
 
@@ -75,7 +61,7 @@ A debian/ubuntu based CLI/TUI disk management software
 
 ### 🔹 DwRast
 
-A Cpu Rasterizer build from scratch in C/C++ with AVX2
+A CPU rasterizer built from scratch in C/C++ with AVX2
 
 **Stack:** C/C++ · AVX2 · GTK4
 
@@ -88,7 +74,7 @@ A Cpu Rasterizer build from scratch in C/C++ with AVX2
 
 ### 🔹 Sectr_C
 
-Sectr-ctl rewriten in C and completly redesigned
+Sectr-ctl rewritten in C and completely redesigned
 
 **Stack:** C
 
@@ -99,7 +85,7 @@ Sectr-ctl rewriten in C and completly redesigned
 
 ### 🔹 very-simple-calc
 
-a super simple CLI calculator in x86 NASM
+A super simple CLI calculator in x86 NASM
 
 **Stack:** x86 NASM
 
