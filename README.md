@@ -59,7 +59,7 @@ A Debian/Ubuntu-based CLI/TUI disk management software
 </td>
 <td width="50%">
 
-### 🔹 DwRast
+### 🔹 OpenRast
 
 A CPU rasterizer built from scratch in C/C++ with AVX2
 
